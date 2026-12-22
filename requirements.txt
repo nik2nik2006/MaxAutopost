@@ -10,8 +10,8 @@ certifi==2026.10.23
 frozenlist==1.8.0
 idna==3.20
 magic-filter==1.0.12
-maxapi==1.2.4
-multidict==7.2.1
+maxapi
+multidict
 propcache==0.5.4
 puremagic==1.30
 pyaes==1.6.1
